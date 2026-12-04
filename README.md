@@ -1,4 +1,4 @@
-# AMBANIME - Tugas PBO Java Swing
+# AMBANIME
 
 ## Identitas Mahasiswa
 - **Nama**: `Rafi Akmal`
