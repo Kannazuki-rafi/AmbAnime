@@ -1,4 +1,5 @@
 # AmbAnime Perfected (with Gemini CLI)
+Tidak untuk tugas kuliah karena generative ai
 
 ## Deskripsi Program
 **AMBANIME (Versi Perfected)** adalah aplikasi desktop **Java Swing** dengan 2 menu utama:
