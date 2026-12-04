@@ -34,7 +34,6 @@
   - `IOException` saat terjadi kegagalan baca/tulis file CSV.
 
 ## Cara Menjalankan Program
-Pastikan **JDK (Java Development Kit)** sudah terpasang, lalu jalankan perintah berikut dari root folder project:
 
 ```powershell
 javac -encoding UTF-8 -d bin src\animelist\*.java
