@@ -1,10 +1,5 @@
 # AmbAnime Perfected (with Gemini CLI)
 
-## Identitas Mahasiswa
-- **Nama**: `[Isi Nama Lengkap Anda]`
-- **NIM**: `[Isi NIM Anda]`
-- **Kelas**: `[Isi Kelas Anda]`
-
 ## Deskripsi Program
 **AMBANIME (Versi Perfected)** adalah aplikasi desktop **Java Swing** dengan 2 menu utama:
 1. **Menu 1 — Daftar Anime (Online / Offline)**:
@@ -16,7 +11,6 @@
    - Pencarian judul *real-time*, filter status, **Auto-Status Update** (`watched == total` → `Completed`), dan statistik ringkas (`Total Anime`, `Completed`, `Mean Score`).
 
 ## Cara Menjalankan Program
-Jalankan perintah berikut dari dalam folder `AmbAnime perfected (with gemini (cli))`:
 
 ```powershell
 javac -encoding UTF-8 -d bin src\animelist\*.java
@@ -24,10 +18,3 @@ java -cp bin animelist.Main
 ```
 
 ## Screenshot GUI
-> *Tambahkan minimal 2 screenshot aplikasi saat dijalankan ke folder `screenshots/`.*
-
-### 1. Menu Daftar Anime (Online / Offline)
-![Menu Daftar Anime](screenshots/1_katalog_online_offline.png)
-
-### 2. Menu Tambah & Kelola Anime (My List)
-![Menu My List](screenshots/2_kelola_my_list.png)
