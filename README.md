@@ -1,9 +1,9 @@
 # AMBANIME - Tugas PBO Java Swing
 
 ## Identitas Mahasiswa
-- **Nama**: `[Isi Nama Lengkap Anda]`
-- **NIM**: `[Isi NIM Anda]`
-- **Kelas**: `[Isi Kelas Anda]`
+- **Nama**: `Rafi Akmal`
+- **NIM**: `L0125124`
+- **Kelas**: `C`
 
 ## Deskripsi Program
 **AMBANIME** adalah aplikasi desktop berbasis **Java Swing** untuk mencatat dan mengelola daftar tontonan anime secara manual dan lokal tanpa koneksi API eksternal, dengan penyimpanan persisten ke file CSV (`my_anime_list.csv`).
@@ -42,10 +42,9 @@ java -cp bin animelist.Main
 ```
 
 ## Screenshot GUI
-> *Tambahkan minimal 2 screenshot aplikasi saat dijalankan ke folder `screenshots/` lalu sesuaikan nama file di bawah ini sebelum dikumpulkan ke GitHub.*
 
-### 1. Tampilan Utama & Daftar Anime
-![Tampilan Utama](screenshots/1_tampilan_utama.png)
+### 1. Tambah ke Daftar Anime
+![Tambah ke daftar anime](Tambah%20ke%20daftar%20anime.png)
 
-### 2. Fitur Pencarian / Filter / Update Data
-![Fitur Pencarian dan Update](screenshots/2_pencarian_update.png)
+### 2. Update Daftar Anime
+![Update daftar anime](Update%20daftar%20anime.png)
